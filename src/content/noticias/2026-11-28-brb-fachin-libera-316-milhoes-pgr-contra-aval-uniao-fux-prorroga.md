@@ -1,6 +1,6 @@
 ---
 title: "BRB: Fachin libera R$ 316 milhões, PGR se opõe a obrigar a União a avalizar empréstimo e Fux dá mais 15 dias"
-description: "Três decisões no STF sobre o Banco de Brasília: repasse de R$ 316 milhões do Master, parecer da PGR contra o aval federal e prazo extra para depósitos."
+description: "Três movimentos no STF sobre o Banco de Brasília: repasse de R$ 316 milhões do Master, parecer da PGR contra o aval federal e prazo extra para depósitos."
 date: 2026-11-28
 editoria: "Brasil"
 keywords: ["BRB", "Banco Master", "STF", "PGR", "Distrito Federal"]
@@ -12,11 +12,13 @@ fontes:
     url: "https://www.estadao.com.br/economia/pgr-se-opoe-a-obrigacao-do-governo-federal-de-avalizar-emprestimo-ao-brb/"
   - titulo: "Estadão: Fux prorroga por 15 dias contrato do BRB com tribunal da Bahia e evita nova crise no banco"
     url: "https://www.estadao.com.br/economia/fux-prorroga-por-15-dias-contrato-do-brb-com-tribunal-da-bahia-e-evita-nova-crise-no-banco/"
+  - titulo: "Banco Central: Resolução CMN nº 4.222, estatuto e regulamento do FGC"
+    url: "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o&numero=4222"
 draft: false
 gate: true
 ---
 
-O Banco de Brasília (BRB), controlado pelo governo do Distrito Federal, foi alvo de três decisões no Supremo Tribunal Federal (STF) e na Procuradoria-Geral da República (PGR) entre quinta-feira (26) e sexta-feira (27). O presidente do STF, Edson Fachin, liberou um repasse de R$ 316 milhões ao banco, retidos na liquidação do Banco Master. O procurador-geral, Paulo Gonet, se manifestou contra obrigar a União a garantir um empréstimo ao BRB. E o ministro Luiz Fux prorrogou por 15 dias o contrato que mantém no banco os depósitos judiciais do Tribunal de Justiça da Bahia.
+O Banco de Brasília (BRB), controlado pelo governo do Distrito Federal, foi alvo de duas decisões no Supremo Tribunal Federal (STF) e de um parecer da Procuradoria-Geral da República (PGR) entre quinta-feira (26) e sexta-feira (27). O presidente do STF, Edson Fachin, liberou um repasse de R$ 316 milhões ao banco, retidos na liquidação do Banco Master. O procurador-geral, Paulo Gonet, se manifestou contra obrigar a União a garantir um empréstimo ao BRB. E o ministro Luiz Fux prorrogou por 15 dias o contrato que mantém no banco os depósitos judiciais do Tribunal de Justiça da Bahia.
 
 ## O repasse do Master
 
@@ -38,8 +40,8 @@ Segundo o Estadão, a governadora disse que haverá uma solução para o banco e
 
 ## Por que importa
 
-O BRB enfrenta a pior crise de sua história por causa das carteiras com ativos falsos compradas do Master, alvo de investigação da Polícia Federal que apura fraude estimada em R$ 17 bilhões, segundo o Estadão. Os depósitos de clientes em bancos como o BRB têm a cobertura do FGC até R$ 250 mil por CPF e por instituição.
+O BRB vive sua pior crise por causa das carteiras com ativos falsos compradas do Master, alvo de investigação da Polícia Federal que apura fraude estimada em R$ 17 bilhões, segundo o Estadão. Os depósitos de clientes em bancos como o BRB têm a cobertura do FGC até R$ 250 mil por CPF ou CNPJ, somados os créditos na mesma instituição ou no mesmo conglomerado financeiro, segundo o regulamento do fundo aprovado pelo Conselho Monetário Nacional (Resolução CMN nº 4.222).
 
 ## A leitura do Grafous
 
-O parecer da PGR acerta ao lembrar que garantia federal não é direito de quem pede. Transferir à União, e portanto a todos os contribuintes, o risco de um banco estadual que errou na gestão seria um mau precedente. A saída para o BRB precisa vir de quem o controla, com transparência sobre os custos, e o caso reforça a importância de governança e supervisão rigorosas em bancos públicos. Este texto tem caráter informativo e não constitui recomendação de investimento.
+O parecer da PGR acerta ao lembrar que garantia federal não é direito de quem pede. Transferir à União, e portanto a todos os contribuintes, o risco de um banco estadual que errou na gestão seria um mau precedente. Qualquer que seja a saída para o BRB, os custos precisam ficar claros para quem vai pagá-los, e o caso reforça a importância de governança e supervisão rigorosas em bancos públicos. Este texto tem caráter informativo e não constitui recomendação de investimento.
