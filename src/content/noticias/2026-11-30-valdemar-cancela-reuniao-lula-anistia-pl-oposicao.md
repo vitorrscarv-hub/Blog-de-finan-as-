@@ -34,9 +34,9 @@ No mesmo domingo, Edinho Silva afirmou em nota que Lula e o partido estão dispo
 
 ## A divisão na direita
 
-O anúncio da reunião já havia provocado críticas dentro da própria oposição, segundo O Antagonista. O deputado eleito Jeffrey Chiquini (Novo-PR) chamou o encontro de "inadmissível" e pediu a expulsão de Valdemar do PL. O deputado eleito Rony Gabriel (Podemos-RS) acusou a direção do partido de negociar espaços com Lula e com o presidente da Câmara, Hugo Motta.
+O anúncio da reunião já havia provocado críticas dentro da própria oposição, segundo O Antagonista. O deputado eleito Jeffrey Chiquini (Novo-PR) chamou o encontro de "inadmissível" e pediu a expulsão de Valdemar do PL. O deputado eleito Rony Gabriel (Podemos-RS) acusou Valdemar de negociar espaços políticos com Lula e com o presidente da Câmara, Hugo Motta.
 
-Houve também quem defendesse a conversa. "Faz parte do processo democrático o presidente de um partido conversar com o presidente da República", disse o deputado Lúcio Mosquini (PL-RO), segundo o Estadão. Antes da nota, Valdemar havia dito que o PL votará a favor do que for de interesse do país.
+Houve também quem defendesse a conversa. "Faz parte do processo democrático o presidente de um partido conversar com o presidente da República", disse o deputado Lúcio Mosquini (PL-RO), segundo o Estadão. Antes da nota, Valdemar havia dito que o PL votará a favor do que for de interesse do país, segundo o jornal.
 
 ## A leitura do Grafous
 
