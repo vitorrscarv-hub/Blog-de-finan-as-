@@ -53,13 +53,13 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-11-30-caged-outubro-3-mil-vagas-pior-outubro-serie',
         '2026-11-30-valdemar-cancela-reuniao-lula-anistia-pl-oposicao',
         '2026-11-30-divida-bruta-83-7-pib-outubro-superavit-primario-49-bi',
         '2026-11-28-dino-suspende-emendas-flavio-bolsonaro-79-milhoes-exterior',
         '2026-11-28-brb-fachin-libera-316-milhoes-pgr-contra-aval-uniao-fux-prorroga',
         '2026-11-27-governo-central-superavit-52-bi-outubro-deficit-37-9-bi-no-ano',
         '2026-11-27-planalto-confirma-trabuco-fazenda-congresso-elogia-esquerda-critica',
-        '2026-11-27-pnad-desemprego-5-1-trimestre-outubro-empata-minimo-serie',
       ],
     },
   },
