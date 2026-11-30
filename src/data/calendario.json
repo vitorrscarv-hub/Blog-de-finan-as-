@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-11-27",
+  "atualizado": "2026-11-30",
   "acoes": [
     {
       "empresa": "Cury",
@@ -215,6 +215,18 @@
       "fonte": {
         "titulo": "B3: proventos em dinheiro de TIM (TIMS), consulta ao cadastro da companhia em 23/11/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlRJTVMiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Taesa",
+      "ticker": "TAEE11",
+      "tipo": "Dividendo",
+      "valorPorAcao": 1.05610815696,
+      "dataCom": "2026-11-16",
+      "dataPagamento": "2027-01-27",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de TAESA (TAEE), consulta ao cadastro da companhia em 30/11/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlRBRUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
