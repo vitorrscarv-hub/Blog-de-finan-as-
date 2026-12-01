@@ -10,6 +10,10 @@ fontes:
     url: "https://www.gazetadopovo.com.br/republica/lula-confirma-alckmin-como-ministro-da-seguranca-publica/"
   - titulo: "O Antagonista: Lula arrisca ao escolher Alckmin para a Segurança, diz oposição"
     url: "https://oantagonista.com.br/brasil/lula-arrisca-ao-escolher-alckmin-para-a-seguranca-diz-oposicao/"
+  - titulo: "Gazeta do Povo: Escolha de Trabuco irrita parte da esquerda e gera críticas da oposição"
+    url: "https://www.gazetadopovo.com.br/republica/trabuco-na-fazenda-agrada-cupula-congresso-mas-irrita-esquerda-e-oposicao/"
+  - titulo: "Constituição Federal, art. 144 (Planalto)"
+    url: "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
 draft: false
 gate: true
 ---
@@ -20,9 +24,9 @@ O vice-presidente Geraldo Alckmin (PSB) vai comandar o futuro Ministério da Seg
 
 ## A PEC e a criação da pasta
 
-De acordo com a nota, a PEC fortalece a integração entre as forças de segurança da União, dos estados e dos municípios, amplia os recursos do setor com financiamento contínuo e prevê penas mais severas. Segundo a Gazeta do Povo, porém, a emenda ainda não havia sido promulgada pelo presidente do Congresso, Davi Alcolumbre (União-AP). Lula já disse que criará o ministério por medida provisória, mas o governo não informou se isso ocorrerá ainda neste ano, de acordo com o jornal.
+De acordo com a nota, a PEC fortalece a integração entre as forças de segurança da União, dos estados e dos municípios, amplia os recursos do setor com financiamento contínuo e prevê penas mais severas. Segundo a Gazeta do Povo, porém, a emenda ainda não havia sido promulgada pelo presidente do Senado, Davi Alcolumbre (União-AP). Lula já disse que criará o ministério por medida provisória, mas o governo não informou se isso ocorrerá ainda neste ano, de acordo com o jornal.
 
-Alckmin governou São Paulo por quatro mandatos e, no atual governo, além de vice, comandou o Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Seu nome chegou a ser cotado para a Fazenda antes da escolha de Trabuco.
+Alckmin governou São Paulo por quatro mandatos e, no atual governo, além de vice, comandou o Ministério do Desenvolvimento, Indústria, Comércio e Serviços. Seu nome chegou a ser cotado para a Fazenda antes da escolha de Trabuco, segundo o mesmo jornal.
 
 ## As críticas e o outro lado
 
@@ -36,7 +40,7 @@ Nem todos os adversários do governo seguiram essa linha. "Geraldo Alckmin, embo
 
 ## O que vem pela frente
 
-No cargo, Alckmin terá de negociar diretamente com os governadores a divisão de recursos e as atribuições de cada ente federativo na segurança, que a PEC redesenhou. A segurança pública é atribuição principalmente dos estados, que comandam as polícias militares e civis, o que torna a coordenação com os governadores o centro do trabalho da nova pasta.
+No cargo, Alckmin terá de negociar diretamente com os governadores a divisão de recursos e as atribuições de cada ente federativo na segurança, que a PEC aprovada pelo Congresso redesenha, segundo O Antagonista. A segurança pública é atribuição principalmente dos estados: pelo artigo 144 da Constituição, as polícias militares e civis se subordinam aos governadores, o que torna a coordenação com eles o centro do trabalho da nova pasta.
 
 ## A leitura do Grafous
 
