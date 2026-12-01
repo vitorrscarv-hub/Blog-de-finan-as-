@@ -24,13 +24,13 @@ O futuro ministro da Fazenda, Luiz Carlos Trabuco, prometeu nesta terça-feira (
 
 Trabuco defendeu maior harmonia entre a política fiscal e a monetária, conduzida pelo Banco Central, como caminho para reduzir o custo do crédito e estimular o investimento, segundo a Gazeta do Povo. Ele disse que o presidente do BC, Gabriel Galípolo, "sabe o que deve ser feito" para apoiar essa harmonia, e pediu apoio do Congresso e do Judiciário para as medidas necessárias.
 
-O futuro ministro também afirmou que o ajuste não deve comprometer os programas sociais. "A trajetória consistente na melhora do perfil da dívida pública, preservando, sim, as políticas sociais, nos levará a um ambiente de maior confiança no futuro por parte dos agentes econômicos, dos consumidores e dos brasileiros", declarou, segundo a Gazeta do Povo. A ressalva repete a linha dada por Lula nos últimos pronunciamentos.
+O futuro ministro também afirmou que o ajuste não deve comprometer os programas sociais. "A trajetória consistente na melhora do perfil da dívida pública, preservando, sim, as políticas sociais, nos levará a um ambiente de maior confiança no futuro por parte dos agentes econômicos, dos consumidores e dos brasileiros", declarou, segundo a Gazeta do Povo. Segundo o jornal, a ressalva repete a linha dada por Lula nos últimos pronunciamentos.
 
 ## O balanço de Durigan
 
 Durigan, que deixa o cargo no fim do ano, fez um balanço de sua gestão. "Gostaríamos de ter feito mais, aprovado mais, reduzido mais gasto, limitado mais gasto, feito uma recomposição tributária, olhando para as lacunas e para os abusos que existem, mas acho que, dentro do possível, dentro de todas as conjunções de força, fizemos um bom trabalho", disse, segundo o Estadão. Ele afirmou que Trabuco assumirá já com a proteção dada pelo Supremo Tribunal Federal contra as chamadas pautas-bomba do Congresso e se colocou à disposição para ajudar o sucessor a buscar o grau de investimento nos próximos quatro anos.
 
-O atual ministro reconheceu que o risco fiscal pesa sobre os juros. "Não é o único, mas, sem dúvida nenhuma, é a nossa principal alavanca", afirmou, de acordo com a Gazeta do Povo. Durigan listou quatro desafios para o próximo governo: governabilidade, cenário externo, segurança e economia.
+O atual ministro reconheceu que o risco fiscal pesa sobre os juros. "Não é o único [...], mas, sem dúvida nenhuma, é a nossa principal alavanca", afirmou, de acordo com a Gazeta do Povo. Durigan listou quatro desafios para o próximo governo: governabilidade, cenário externo, segurança e economia.
 
 ## O ponto de partida
 
