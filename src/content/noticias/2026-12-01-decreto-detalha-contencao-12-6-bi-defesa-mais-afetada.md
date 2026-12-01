@@ -6,8 +6,8 @@ editoria: "Brasil"
 keywords: ["Orçamento 2026", "contingenciamento", "bloqueio", "Ministério do Planejamento", "contas públicas"]
 teaser: "O governo publicou o decreto que distribui a contenção de R$ 12,6 bilhões no Orçamento de 2026. A Defesa concentra R$ 3,7 bilhões, e as emendas, R$ 2,59 bilhões. [LINK]"
 fontes:
-  - titulo: "Estadão: Governo Lula detalha contenção de R$ 12,6 bi no Orçamento de 2026; veja ministérios mais afetados"
-    url: "https://www.estadao.com.br/economia/governo-lula-detalhe-contencao-de-r-126-bi-no-orcamento-de-2026-veja-ministerios-mais-afetados/"
+  - titulo: "Ministério do Planejamento: Governo reduz contenção de despesas em R$ 3,43 bilhões e encerra o faseamento de empenho"
+    url: "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/governo-reduz-contencao-de-despesas-em-r-3-43-bilhoes-e-encerra-o-faseamento-de-empenho"
   - titulo: "Ministério do Planejamento: Governo reduz contenção das despesas em R$ 3,4 bilhões, para R$ 12,6 bilhões em 2026"
     url: "https://www.gov.br/planejamento/pt-br/assuntos/noticias/2026/governo-reduz-contencao-das-despesas-em-r-3-4-bilhoes-para-r-12-6-bilhoes-em-2026"
   - titulo: "Ministério do Planejamento: sancionada a Lei Complementar nº 239/2026"
@@ -20,7 +20,7 @@ draft: false
 gate: true
 ---
 
-O governo federal publicou na noite de segunda-feira (30), em edição extra do Diário Oficial da União, o decreto de programação orçamentária e financeira do quinto bimestre de 2026. O texto distribui entre os ministérios a contenção de R$ 12,6 bilhões em despesas anunciada na semana passada no Relatório de Avaliação de Receitas e Despesas Primárias. O Ministério da Defesa é o mais afetado, com R$ 3,7 bilhões retidos; em todos os demais ministérios, a contenção fica abaixo de R$ 1 bilhão, segundo o Estadão.
+O governo federal publicou na segunda-feira (30) o decreto de programação orçamentária e financeira do quinto bimestre de 2026. O texto distribui entre os ministérios a contenção de R$ 12,6 bilhões em despesas anunciada na semana passada no Relatório de Avaliação de Receitas e Despesas Primárias. O Ministério da Defesa é o mais afetado, com R$ 3,7 bilhões retidos; em todos os demais ministérios, a contenção fica abaixo de R$ 1 bilhão, segundo o Ministério do Planejamento.
 
 ## Bloqueio e contingenciamento
 
@@ -41,9 +41,9 @@ Segundo o Planejamento, a redução foi distribuída entre vários órgãos e co
 
 ## Fim do faseamento
 
-O decreto também encerra o chamado faseamento dos limites de empenho, mecanismo que, no quarto bimestre, restringia R$ 24,06 bilhões das despesas discricionárias do Executivo até novembro. Com isso, os limites passam a estar integralmente disponíveis em dezembro. "Esse instrumento foi adotado ao longo do exercício como parte da estratégia de gestão das contas públicas, de forma a ajustar o ritmo de execução dos gastos à evolução das receitas", explicou o Planejamento, segundo o Estadão.
+O decreto também encerra o chamado faseamento dos limites de empenho, mecanismo que, no quarto bimestre, restringia R$ 24,06 bilhões das despesas discricionárias do Executivo até novembro. Com isso, os limites passam a estar integralmente disponíveis em dezembro. "Esse instrumento foi adotado ao longo do exercício como parte da estratégia de gestão das contas públicas, de forma a ajustar o ritmo de execução dos gastos à evolução das receitas", explicou o Planejamento.
 
-A redução da contenção foi possível em parte pela lei complementar sancionada em 24 de novembro, que retirou do cálculo da meta de 2026 até R$ 10,5 bilhões em despesas com a subvenção ao diesel. Segundo o relatório do quinto bimestre, a dedução respondeu por R$ 1,3 bilhão da queda no contingenciamento.
+A redução da contenção foi possível em parte pela lei complementar sancionada em 24 de novembro, que retirou do cálculo da meta de 2026 até R$ 10,5 bilhões em despesas com a subvenção ao diesel. Segundo o Planejamento, a redução de R$ 1,3 bilhão no contingenciamento já considera essa dedução.
 
 ## O quadro fiscal
 
@@ -51,4 +51,4 @@ A decisão vem num momento de pressão sobre as contas. O Governo Central acumul
 
 ## A leitura do Grafous
 
-Liberar limites no fim do ano dá fôlego à execução do orçamento, mas não resolve o problema de fundo. Contingenciamento e bloqueio são ferramentas de curto prazo, que adiam gastos sem mexer na trajetória das despesas obrigatórias. Mudar a meta para acomodar subsídios, como no caso do diesel, enfraquece a regra. O que daria previsibilidade é uma revisão estrutural do gasto, tema que a nova equipe econômica terá de enfrentar logo no início do mandato. Este texto tem caráter informativo e não constitui recomendação de investimento.
+Liberar limites no fim do ano dá fôlego à execução do orçamento, mas não resolve o problema de fundo. Contingenciamento e bloqueio são ferramentas de curto prazo, que adiam gastos sem mexer na trajetória das despesas obrigatórias. Mudar a meta para acomodar subsídios, como no caso do diesel, enfraquece a regra. O que daria previsibilidade é uma revisão estrutural do gasto, tema que fica para o próximo mandato. Este texto tem caráter informativo e não constitui recomendação de investimento.
