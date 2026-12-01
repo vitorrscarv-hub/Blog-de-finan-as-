@@ -53,14 +53,13 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-01-lula-confirma-alckmin-ministerio-seguranca-publica',
+        '2026-12-01-decreto-detalha-contencao-12-6-bi-defesa-mais-afetada',
         '2026-11-28-dino-suspende-emendas-flavio-bolsonaro-79-milhoes-exterior',
         '2026-11-28-brb-fachin-libera-316-milhoes-pgr-contra-aval-uniao-fux-prorroga',
         '2026-11-27-governo-central-superavit-52-bi-outubro-deficit-37-9-bi-no-ano',
         '2026-11-27-planalto-confirma-trabuco-fazenda-congresso-elogia-esquerda-critica',
         '2026-11-27-pnad-desemprego-5-1-trimestre-outubro-empata-minimo-serie',
-        '2026-11-26-trabuco-volta-alvorada-resposta-lula-ptax-cai-2-3',
-        '2026-11-26-lula-sonda-trabuco-fazenda-banqueiro-avalia',
-        '2026-11-26-ipca-15-novembro-0-22-12-meses-4-64-alimentos',
       ],
     },
   },
