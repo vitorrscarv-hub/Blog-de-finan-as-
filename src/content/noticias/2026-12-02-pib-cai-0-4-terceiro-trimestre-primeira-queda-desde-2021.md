@@ -28,7 +28,7 @@ Na comparação com o terceiro trimestre de 2025, a economia ainda cresceu 1,1%.
 
 ## Pelo lado da produção
 
-Os serviços, que respondem pela maior parte da economia, recuaram 0,4% sobre o trimestre anterior. A indústria cresceu 1,0% e a agropecuária, 0,6%. O valor adicionado da economia como um todo caiu 0,3%. Ou seja, o avanço da indústria, puxado pela extração de petróleo e minérios, não compensou a perda de ritmo do comércio, dos transportes e dos demais serviços, que pesam mais no total.
+Os serviços, que respondem pela maior parte da economia, recuaram 0,4% sobre o trimestre anterior. A indústria cresceu 1,0% e a agropecuária, 0,6%. O valor adicionado da economia como um todo caiu 0,3%. Ou seja, o avanço da indústria não compensou a perda de ritmo do comércio, dos transportes e dos demais serviços, que pesam mais no total.
 
 Na comparação com o mesmo trimestre de 2025, os destaques foram as indústrias extrativas, com alta de 11,6%, e a agropecuária, com 6,5%. No sentido contrário, a indústria de transformação caiu 1,7%, o comércio recuou 1,7% e o setor de transporte, armazenagem e correio, 1,1%.
 
@@ -40,10 +40,10 @@ Em 12 meses, o investimento acumula queda de 1,0%, enquanto o consumo das famíl
 
 ## O contexto
 
-No ano, a agropecuária acumula alta de 5,8% e é o setor que mais contribui para o crescimento, beneficiada pela safra. A indústria acumula 1,6% e os serviços, 1,6%.
+No ano, a agropecuária acumula alta de 5,8% e é, entre os três grandes setores, o que mais cresce. A indústria acumula 1,6% e os serviços, 1,6%.
 
 
-O dado reforça sinais recentes de desaceleração. O Novo Caged registrou em outubro a criação de apenas 3.271 vagas formais, o pior resultado para o mês desde o início da série, em 2020. Por outro lado, a taxa de desemprego da PNAD Contínua ficou em 5,1% no trimestre até outubro, empatada com o menor nível da série. Com juros altos, a atividade tende a perder ritmo, e o resultado do PIB deve entrar nas discussões sobre os próximos passos da política monetária.
+O dado reforça sinais recentes de desaceleração. O Novo Caged registrou em outubro a criação de apenas 3.271 vagas formais, segundo o Ministério do Trabalho e Emprego. Por outro lado, a taxa de desemprego da PNAD Contínua ficou em 5,1% no trimestre até outubro, empatada com o menor nível da série. Com juros altos, a atividade tende a perder ritmo, e o resultado do PIB deve entrar nas discussões sobre os próximos passos da política monetária.
 
 Os números das Contas Nacionais são revistos a cada divulgação, e as taxas dos trimestres anteriores podem mudar.
 
