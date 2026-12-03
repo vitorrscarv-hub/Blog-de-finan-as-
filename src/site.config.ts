@@ -53,15 +53,13 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-03-governo-prepara-pec-ajuste-fiscal-gatilhos-ate-80-bi',
+        '2026-12-03-producao-industrial-outubro-cai-0-2-terceira-queda-seguida',
         '2026-12-01-lula-confirma-alckmin-ministerio-seguranca-publica',
         '2026-12-01-decreto-detalha-contencao-12-6-bi-defesa-mais-afetada',
         '2026-11-30-caged-outubro-3-mil-vagas-pior-outubro-serie',
         '2026-11-30-valdemar-cancela-reuniao-lula-anistia-pl-oposicao',
         '2026-11-30-divida-bruta-83-7-pib-outubro-superavit-primario-49-bi',
-        '2026-11-28-dino-suspende-emendas-flavio-bolsonaro-79-milhoes-exterior',
-        '2026-11-28-brb-fachin-libera-316-milhoes-pgr-contra-aval-uniao-fux-prorroga',
-        '2026-11-27-governo-central-superavit-52-bi-outubro-deficit-37-9-bi-no-ano',
-        '2026-11-27-planalto-confirma-trabuco-fazenda-congresso-elogia-esquerda-critica',
       ],
     },
   },
