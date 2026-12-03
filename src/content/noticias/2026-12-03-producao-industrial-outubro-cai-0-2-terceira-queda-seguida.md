@@ -16,7 +16,7 @@ draft: false
 gate: true
 ---
 
-A produção industrial brasileira caiu 0,2% em outubro em relação a setembro, já descontados os efeitos sazonais, segundo a Pesquisa Industrial Mensal Produção Física divulgada pelo IBGE nesta quinta-feira (3). É a terceira queda mensal seguida: a indústria havia recuado 0,7% em agosto e 0,9% em setembro, pelos dados revisados da série.
+A produção industrial brasileira caiu 0,2% em outubro em relação a setembro, já descontados os efeitos sazonais, segundo a Pesquisa Industrial Mensal Produção Física divulgada pelo IBGE nesta quinta-feira (3). É a terceira queda mensal seguida: a indústria havia recuado 0,7% em agosto e 0,9% em setembro, pelos dados atuais da série.
 
 Na comparação com outubro de 2025, a produção caiu 2,8%. No acumulado de janeiro a outubro, a indústria cresce apenas 0,1%. Em 12 meses, o saldo passou a ser negativo, com queda de 0,1%. É a primeira vez que o indicador acumulado em 12 meses fica abaixo de zero desde agosto de 2023.
 
@@ -30,13 +30,13 @@ Em outubro, as duas grandes seções da indústria recuaram: a indústria extrat
 
 Entre as grandes categorias, os bens de consumo duráveis tiveram a maior queda no mês, de 2,6%. Os bens de capital, que indicam investimento em máquinas e equipamentos, recuaram 0,8%. Os bens intermediários, insumos usados por outras indústrias, caíram 0,2%, enquanto os bens de consumo semiduráveis e não duráveis, como roupas e alimentos, subiram 0,4%.
 
-Na comparação com outubro de 2025, os bens de capital caem 8,1%, e os bens de consumo, 6,0%. Entre os semiduráveis, a queda chega a 16,3%. No sentido contrário, combustíveis e lubrificantes elaborados sobem 7,8%, e os automóveis de passeio, 3,2%.
+Na comparação com outubro de 2025, os bens de capital caem 8,1%, e os bens de consumo, 6,0%. Entre os semiduráveis, a queda chega a 16,3%. No sentido contrário, combustíveis e lubrificantes elaborados (exceto gasolina, que cai 11,4%) sobem 7,8%, e os automóveis de passeio, 3,2%.
 
 ## O contexto
 
-O dado reforça o quadro de desaceleração mostrado pelo PIB do terceiro trimestre, divulgado pelo IBGE na quarta-feira (2), que caiu 0,4% em relação ao trimestre anterior, a primeira queda desde 2021. Nas Contas Nacionais, a indústria ainda havia crescido no terceiro trimestre, sustentada pela extração; os números de outubro mostram que a perda de ritmo chegou também à indústria extrativa.
+O dado reforça o quadro de desaceleração mostrado pelo PIB do terceiro trimestre, divulgado pelo IBGE na quarta-feira (2), que caiu 0,4% em relação ao trimestre anterior, a primeira queda desde 2021. Nas Contas Nacionais, a indústria ainda havia crescido no terceiro trimestre, sustentada pela extração e pela construção (alta de 2,0% em cada uma), com a transformação em queda de 0,2%. Em outubro, a extrativa também recuou no mês (-0,3%), depois de subir 1,6% em setembro, e seu crescimento contra o mesmo mês de 2025 desacelerou de 4,3% para 1,6%.
 
-A queda dos bens de capital é especialmente relevante para quem acompanha o ciclo de investimento: ela sugere que as empresas seguem adiando compras de máquinas e equipamentos, num ambiente de juros altos e incerteza sobre as contas públicas.
+A queda dos bens de capital é especialmente relevante para quem acompanha o ciclo de investimento, porque mede a produção de máquinas e equipamentos: além do recuo de 0,8% no mês, a categoria está 8,1% abaixo de outubro de 2025.
 
 ## A leitura do Grafous
 
