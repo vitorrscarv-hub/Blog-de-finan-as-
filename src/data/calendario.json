@@ -1,18 +1,6 @@
 {
-  "atualizado": "2026-12-02",
+  "atualizado": "2026-12-03",
   "acoes": [
-    {
-      "empresa": "Allos",
-      "ticker": "ALOS3",
-      "tipo": "Dividendo",
-      "valorPorAcao": 0.291918638,
-      "dataCom": "2026-11-19",
-      "dataPagamento": "2026-12-02",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de ALLOS (ALOS), consulta ao cadastro da companhia em 23/11/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFMT1MiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
     {
       "empresa": "Ultrapar",
       "ticker": "UGPA3",
@@ -122,6 +110,30 @@
       }
     },
     {
+      "empresa": "Bradesco",
+      "ticker": "BBDC3",
+      "tipo": "JCP",
+      "valorPorAcao": 0.017249826,
+      "dataCom": "2026-12-01",
+      "dataPagamento": "2027-01-04",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de BRADESCO (BBDC), consulta ao cadastro da companhia em 03/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkJCREMiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Bradesco",
+      "ticker": "BBDC4",
+      "tipo": "JCP",
+      "valorPorAcao": 0.018974809,
+      "dataCom": "2026-12-01",
+      "dataPagamento": "2027-01-04",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de BRADESCO (BBDC), consulta ao cadastro da companhia em 03/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkJCREMiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
       "empresa": "Itaúsa",
       "ticker": "ITSA4",
       "tipo": "JCP",
@@ -143,6 +155,18 @@
       "fonte": {
         "titulo": "B3: proventos em dinheiro de ITAUUNIBANCO (ITUB), consulta ao cadastro da companhia em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IklUVUIiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Smart Fit",
+      "ticker": "SMFT3",
+      "tipo": "JCP",
+      "valorPorAcao": 0.89039734725,
+      "dataCom": "2026-12-01",
+      "dataPagamento": "2027-01-14",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de SMART FIT (SMFT), consulta ao cadastro da companhia em 03/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlNNRlQiLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
@@ -302,6 +326,17 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo VGRI, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZHUkkiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII GGR ZAG",
+      "ticker": "GGRC11",
+      "valorPorCota": 0.1,
+      "dataBase": "2026-12-01",
+      "dataPagamento": "2026-12-08",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo GGRC, consulta ao cadastro do fundo em 03/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdHUkMiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
