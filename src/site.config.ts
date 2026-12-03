@@ -53,14 +53,14 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-02-lula-adia-indicacao-stf-2027-alcolumbre',
+        '2026-12-02-pf-indicia-vorcaro-pai-cunhado-a-turma-caso-master',
+        '2026-12-02-pib-cai-0-4-terceiro-trimestre-primeira-queda-desde-2021',
         '2026-12-01-trabuco-febraban-primeiro-discurso-metas-fiscais-divida',
         '2026-12-01-lula-confirma-alckmin-ministerio-seguranca-publica',
         '2026-12-01-decreto-detalha-contencao-12-6-bi-defesa-mais-afetada',
         '2026-11-30-caged-outubro-3-mil-vagas-pior-outubro-serie',
         '2026-11-30-valdemar-cancela-reuniao-lula-anistia-pl-oposicao',
-        '2026-11-30-divida-bruta-83-7-pib-outubro-superavit-primario-49-bi',
-        '2026-11-28-dino-suspende-emendas-flavio-bolsonaro-79-milhoes-exterior',
-        '2026-11-28-brb-fachin-libera-316-milhoes-pgr-contra-aval-uniao-fux-prorroga',
       ],
     },
   },
