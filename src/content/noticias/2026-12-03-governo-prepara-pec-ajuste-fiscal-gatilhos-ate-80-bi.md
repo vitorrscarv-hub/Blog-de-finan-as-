@@ -20,7 +20,7 @@ gate: true
 
 O governo prepara uma proposta de emenda à Constituição (PEC) com a segunda etapa do ajuste fiscal, que inclui gatilhos de contenção de gastos a serem acionados se a dívida pública entrar em trajetória de alta, segundo o Estadão/Broadcast. De acordo com pessoas a par do assunto ouvidas pelo jornal, a equipe econômica trabalha com uma economia de cerca de R$ 50 bilhões em despesas e um reforço de pelo menos R$ 20 bilhões nas receitas, o que levaria o esforço total a algo entre R$ 70 bilhões e R$ 80 bilhões, a depender do desenho final.
 
-O ministro do Planejamento, Bruno Moretti, disse na quarta-feira (2) que a expectativa é fechar o texto da PEC nesta quinta-feira (3) e que vai se reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para discutir o assunto, segundo o Estadão. As medidas ainda precisam ser validadas pelo presidente Luiz Inácio Lula da Silva.
+O ministro do Planejamento, Bruno Moretti, disse que a expectativa é fechar o texto da PEC nesta quinta-feira (3) e que vai se reunir com os presidentes da Câmara, Hugo Motta (Republicanos-PB), e do Senado, Davi Alcolumbre (União-AP), para discutir o assunto, segundo o Estadão. As medidas ainda precisam ser validadas pelo presidente Luiz Inácio Lula da Silva.
 
 ## O que está em discussão
 
@@ -34,11 +34,11 @@ Na quarta-feira, o futuro ministro da Fazenda, Luiz Carlos Trabuco, esteve pela 
 
 ## A primeira etapa
 
-A primeira parte do ajuste foi aprovada pelo Congresso e sancionada em 24 de novembro como a Lei Complementar 239/2026, segundo o Ministério do Planejamento. Ela mudou regras de contingenciamento e de benefícios tributários e retirou da meta de 2026 até R$ 10,5 bilhões em gastos com a subvenção ao diesel. A segunda etapa, segundo o Estadão, busca avançar sobre as despesas obrigatórias, que é o que o mercado cobra para melhorar a trajetória da dívida.
+A primeira parte do ajuste foi aprovada pelo Congresso e sancionada em 24 de novembro como a Lei Complementar 239/2026, segundo o Ministério do Planejamento. Ela mudou regras de contingenciamento e de benefícios tributários e retirou do cálculo da meta fiscal até R$ 10,5 bilhões em gastos com a subvenção ao diesel. A segunda etapa, segundo o Estadão, busca avançar sobre as despesas obrigatórias, que é o que o mercado cobra para melhorar a trajetória da dívida.
 
 ## As resistências
 
-O próprio governo reconhece que o corte das emendas obrigatórias deve enfrentar resistência no Congresso, segundo o jornal. Na semana passada, a bancada do PT na Câmara rejeitou publicamente uma segunda etapa de ajuste e disse não aceitar mudanças nos pisos de saúde e educação, de acordo com reportagem anterior do Estadão. O calendário de tramitação ainda está em discussão, e o governo depende de negociação política para aprovar a proposta ainda neste ano.
+O próprio governo reconhece que o corte das emendas obrigatórias deve enfrentar resistência no Congresso, segundo o jornal. Na semana passada, em reunião interna com Moretti, a bancada do PT na Câmara rejeitou uma segunda etapa de ajuste, e o líder do partido, Pedro Uczai (SC), disse não haver diálogo sobre mudanças nos pisos de saúde e educação, de acordo com reportagem anterior do Estadão. O calendário de tramitação ainda está em discussão, e o governo depende de negociação política para aprovar a proposta ainda neste ano.
 
 ## A leitura do Grafous
 
