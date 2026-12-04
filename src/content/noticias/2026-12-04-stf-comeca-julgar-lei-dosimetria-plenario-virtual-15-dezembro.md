@@ -22,7 +22,7 @@ O Supremo Tribunal Federal (STF) começou a julgar nesta sexta-feira (4) a const
 
 De acordo com o Estadão, a lei impede a soma das penas pelos crimes de golpe de Estado e de abolição violenta do Estado Democrático de Direito quando praticados no mesmo contexto, estabelece regras mais favoráveis para a progressão de regime e reduz as penas por crimes cometidos em contexto de multidão, desde que o condenado não tenha exercido liderança ou financiado os atos.
 
-Bolsonaro foi condenado a 27 anos e três meses de prisão no julgamento da trama golpista. Segundo o Estadão, a pena pode ser reduzida em sete anos e permitir que ele passe ao regime semiaberto depois de cerca de dois anos de prisão. Para os generais Walter Braga Netto e Paulo Sérgio Nogueira, a passagem ao semiaberto poderia ocorrer já em 2027, de acordo com o jornal.
+Bolsonaro foi condenado a 27 anos e três meses de prisão no julgamento da trama golpista, segundo O Antagonista. De acordo com o Estadão, a pena pode ser reduzida em sete anos e permitir que ele passe ao regime semiaberto depois de cerca de dois anos de prisão. Para os generais Walter Braga Netto e Paulo Sérgio Nogueira, a passagem ao semiaberto poderia ocorrer já em 2027, de acordo com o jornal.
 
 ## O caminho até aqui
 
@@ -38,4 +38,4 @@ Mesmo que a lei seja validada, sua aplicação dependerá de análise caso a cas
 
 ## A leitura do Grafous
 
-Uma lei aprovada pelo Congresso e mantida após a derrubada de um veto merece ser julgada com rapidez e critérios claros, e é positivo que o Supremo enfim analise o caso em plenário. Mas a forma importa: um tema dessa magnitude, que envolve a liberdade de centenas de condenados, ganharia legitimidade com debate presencial e votos fundamentados em público. A segurança jurídica depende de que o resultado não pareça fruto de negociação política, e sim da Constituição. Este texto tem caráter informativo e não constitui recomendação de investimento.
+Uma lei aprovada pelo Congresso e mantida após a derrubada de um veto merece ser julgada com rapidez e critérios claros, e é positivo que o Supremo enfim analise o caso em plenário. Mas a forma importa: um tema dessa magnitude, que envolve a liberdade de condenados, ganharia legitimidade com debate presencial e votos fundamentados em público. A segurança jurídica depende de que o resultado não pareça fruto de negociação política, e sim da Constituição. Este texto tem caráter informativo e não constitui recomendação de investimento.
