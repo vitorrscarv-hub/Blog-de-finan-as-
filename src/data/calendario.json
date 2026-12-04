@@ -1,18 +1,6 @@
 {
-  "atualizado": "2026-12-03",
+  "atualizado": "2026-12-04",
   "acoes": [
-    {
-      "empresa": "Ultrapar",
-      "ticker": "UGPA3",
-      "tipo": "Dividendo",
-      "valorPorAcao": 1,
-      "dataCom": "2026-11-23",
-      "dataPagamento": "2026-12-03",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de ULTRAPAR (UGPA), consulta ao cadastro da companhia em 24/11/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlVHUEEiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
     {
       "empresa": "ISA Energia",
       "ticker": "ISAE4",
