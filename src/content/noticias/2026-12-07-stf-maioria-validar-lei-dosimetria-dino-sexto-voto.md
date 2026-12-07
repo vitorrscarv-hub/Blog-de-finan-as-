@@ -24,7 +24,7 @@ O julgamento começou na sexta-feira (4) no plenário virtual e tem término pre
 
 A lei impede a soma integral das penas por golpe de Estado e por abolição violenta do Estado Democrático de Direito quando os crimes forem praticados no mesmo contexto: aplica-se a punição do crime mais grave, acrescida de uma fração. Também reduz de um quarto para um sexto, em certas circunstâncias, a parte da pena a cumprir antes da passagem do regime fechado ao semiaberto, e prevê redução para crimes cometidos em contexto de multidão por quem não exerceu liderança nem financiou os atos, de acordo com a Gazeta do Povo.
 
-No caso de Bolsonaro, condenado a 27 anos e três meses, a aplicação das novas regras pode levar a pena a cerca de 20 anos, segundo o Estadão. A defesa espera que ele obtenha a progressão de regime em 2028, informa a Gazeta do Povo. A validação, porém, não reduz nenhuma pena automaticamente. Caberá a Moraes, relator das execuções penais, analisar cada caso. Em seu voto, o relator admitiu manter a soma das punições quando os crimes resultarem de condutas distintas.
+No caso de Bolsonaro, condenado a 27 anos e três meses, a aplicação das novas regras pode levar a pena a cerca de 20 anos, segundo o Estadão. A defesa espera que ele obtenha a progressão de regime em 2028, informa a Gazeta do Povo. A validação, porém, não reduz nenhuma pena automaticamente. Caberá a Moraes, relator das execuções penais, analisar cada caso. Em seu voto, segundo a Gazeta, o relator admitiu manter a soma das punições quando os crimes resultarem de condutas distintas.
 
 ## As ressalvas de Dino
 
@@ -40,6 +40,6 @@ A lei foi aprovada pelo Congresso em dezembro de 2025 como alternativa à anisti
 
 ## A leitura do Grafous
 
-O resultado parcial reconhece o que deveria ser óbvio: cabe ao Congresso, e não ao tribunal, calibrar penas, e uma lei aprovada, vetada e com veto derrubado não poderia ficar mais de seis meses suspensa por decisão de um só ministro. O ponto que merece atenção é o caminho. A pauta andou depois de uma reunião política entre o relator e os dois presidentes do Congresso, em plena disputa pelo comando das Casas, e a aplicação seguirá nas mãos do mesmo relator, caso a caso. Segurança jurídica depende de regras que valem pelo que dizem, não pelo momento em que o tribunal decide aplicá-las. Para o investidor, o efeito direto é pequeno; o indireto está na relação entre os Poderes, que tende a pesar na agenda do Congresso em 2027, inclusive na votação do ajuste fiscal.
+O resultado parcial reconhece o que deveria ser óbvio: cabe ao Congresso, e não ao tribunal, calibrar penas, e uma lei aprovada, vetada e com veto derrubado não poderia ficar mais de seis meses suspensa por decisão de um só ministro. O ponto que merece atenção é o caminho. A pauta andou depois de uma reunião política entre o relator e os dois presidentes do Congresso, em plena disputa pelo comando das Casas, e a aplicação seguirá nas mãos do mesmo relator, caso a caso. Segurança jurídica depende de regras que valem pelo que dizem, não pelo momento em que o tribunal decide aplicá-las. Para o investidor, o efeito direto é pequeno; o indireto está na relação entre os Poderes, que tende a pesar na agenda do Congresso em 2027, inclusive na pauta fiscal.
 
 Este texto tem caráter informativo e não constitui recomendação de investimento.
