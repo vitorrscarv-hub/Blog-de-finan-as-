@@ -53,13 +53,13 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-05-fachin-arquiva-relatorios-seis-ministros-stf-caso-master',
+        '2026-12-05-b3-fazenda-acordo-mercado-regulado-carbono-sbce',
+        '2026-12-04-balanca-comercial-superavit-7-7-bi-novembro-exportacao-recorde',
         '2026-12-04-stf-comeca-julgar-lei-dosimetria-plenario-virtual-15-dezembro',
         '2026-12-04-bc-liquida-bmp-conta-pronta-violacoes-graves',
         '2026-12-03-governo-prepara-pec-ajuste-fiscal-gatilhos-ate-80-bi',
         '2026-12-03-producao-industrial-outubro-cai-0-2-terceira-queda-seguida',
-        '2026-12-02-lula-adia-indicacao-stf-2027-alcolumbre',
-        '2026-12-02-pf-indicia-vorcaro-pai-cunhado-a-turma-caso-master',
-        '2026-12-02-pib-cai-0-4-terceiro-trimestre-primeira-queda-desde-2021',
       ],
     },
   },
