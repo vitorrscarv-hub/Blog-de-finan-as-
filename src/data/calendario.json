@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-04",
+  "atualizado": "2026-12-07",
   "acoes": [
     {
       "empresa": "ISA Energia",
@@ -457,6 +457,17 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo CYCR, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNZQ1IiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII ATHENA I",
+      "ticker": "FATN11",
+      "valorPorCota": 0.8,
+      "dataBase": "2026-12-04",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo FATN, consulta ao cadastro do fundo em 07/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkZBVE4iLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
