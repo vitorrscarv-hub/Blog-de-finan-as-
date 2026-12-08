@@ -1,18 +1,6 @@
 {
-  "atualizado": "2026-12-07",
+  "atualizado": "2026-12-08",
   "acoes": [
-    {
-      "empresa": "ISA Energia",
-      "ticker": "ISAE4",
-      "tipo": "JCP",
-      "valorPorAcao": 0.188959,
-      "dataCom": "2026-10-08",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de ISA ENERGIA (ISAE), consulta ao cadastro da companhia em 03/11/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IklTQUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
     {
       "empresa": "Gerdau",
       "ticker": "GGBR4",
@@ -35,6 +23,18 @@
       "fonte": {
         "titulo": "B3: proventos em dinheiro de GERDAU MET (GOAU), consulta ao cadastro da companhia em 11/11/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkdPQVUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Suzano",
+      "ticker": "SUZB3",
+      "tipo": "Dividendo",
+      "valorPorAcao": 0.00455231,
+      "dataCom": "2026-04-29",
+      "dataPagamento": "2026-12-16",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de SUZANO S.A. (SUZB), consulta ao cadastro da companhia em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlNVWkIiLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
@@ -95,6 +95,30 @@
       "fonte": {
         "titulo": "B3: proventos em dinheiro de COPEL (CPLE), consulta ao cadastro da companhia em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkNQTEUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Petrobras",
+      "ticker": "PETR3",
+      "tipo": "Dividendo",
+      "valorPorAcao": 1.21035949,
+      "dataCom": "2026-12-07",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de PETROBRAS (PETR), consulta ao cadastro da companhia em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlBFVFIiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Petrobras",
+      "ticker": "PETR4",
+      "tipo": "Dividendo",
+      "valorPorAcao": 1.21035949,
+      "dataCom": "2026-12-07",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de PETROBRAS (PETR), consulta ao cadastro da companhia em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlBFVFIiLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
@@ -195,127 +219,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII GUARDIAN",
-      "ticker": "GARE11",
-      "valorPorCota": 0.083,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo GARE, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdBUkUiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII HSI CRI",
-      "ticker": "HSAF11",
-      "valorPorCota": 0.95,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo HSAF, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkhTQUYiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII HSI MALL",
-      "ticker": "HSML11",
-      "valorPorCota": 0.75,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo HSML, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkhTTUwiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII HOTEL MX",
-      "ticker": "HTMX11",
-      "valorPorCota": 1.2,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo HTMX, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkhUTVgiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII LIFE",
-      "ticker": "LIFE11",
-      "valorPorCota": 0.115,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo LIFE, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkxJRkUiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII LVBI VBI",
-      "ticker": "LVBI11",
-      "valorPorCota": 1,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo LVBI, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkxWQkkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII POLO CRI",
-      "ticker": "PORD11",
-      "valorPorCota": 0.094,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo PORD, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlBPUkQiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII PVBI VBI",
-      "ticker": "PVBI11",
-      "valorPorCota": 0.37,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo PVBI, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlBWQkkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII RIZA TX",
-      "ticker": "RZTR11",
-      "valorPorCota": 0.85,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo RZTR, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJaVFIiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII VALOR HE",
-      "ticker": "VGHF11",
-      "valorPorCota": 0.055,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo VGHF, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZHSEYiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII VGRI",
-      "ticker": "VGRI11",
-      "valorPorCota": 0.075,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-07",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo VGRI, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZHUkkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII GGR ZAG",
       "ticker": "GGRC11",
@@ -449,6 +352,39 @@
       }
     },
     {
+      "fundo": "FII BC FUND",
+      "ticker": "BRCR11",
+      "valorPorCota": 0.41,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo BRCR, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJSQ1IiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII BTG CRI",
+      "ticker": "BTCI11",
+      "valorPorCota": 0.09,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo BTCI, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJUQ0kiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII BTHF",
+      "ticker": "BTHF11",
+      "valorPorCota": 0.101,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo BTHF, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJUSEYiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
       "fundo": "FII CYRELA",
       "ticker": "CYCR11",
       "valorPorCota": 0.106,
@@ -457,6 +393,17 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo CYCR, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNZQ1IiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII DEVANT",
+      "ticker": "DEVA11",
+      "valorPorCota": 0.26,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo DEVA, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkRFVkEiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
@@ -479,6 +426,17 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo GTWR, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdUV1IiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII HECTARE",
+      "ticker": "HCTR11",
+      "valorPorCota": 0.22,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo HCTR, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkhDVFIiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
@@ -655,6 +613,39 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo RBRL, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCUkwiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII RBRP PAX",
+      "ticker": "RBRP11",
+      "valorPorCota": 0.35,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo RBRP, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCUlAiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII REC RECE",
+      "ticker": "RECR11",
+      "valorPorCota": 0.9432,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo RECR, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJFQ1IiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII SPX SYN",
+      "ticker": "SPXS11",
+      "valorPorCota": 0.101,
+      "dataBase": "2026-12-07",
+      "dataPagamento": "2026-12-14",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo SPXS, consulta ao cadastro do fundo em 08/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlNQWFMiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
