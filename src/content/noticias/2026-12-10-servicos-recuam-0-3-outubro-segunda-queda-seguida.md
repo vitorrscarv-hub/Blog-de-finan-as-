@@ -12,6 +12,14 @@ fontes:
     url: "https://sidra.ibge.gov.br/tabela/5906"
   - titulo: "IBGE, Sidra, tabela 8688: Pesquisa Mensal de Serviços por atividades"
     url: "https://sidra.ibge.gov.br/tabela/8688"
+  - titulo: "Banco Central, comunicado da 283ª reunião do Copom: Copom mantém a taxa Selic em 13,75% a.a. (9/12/2026)"
+    url: "https://www.bcb.gov.br/controleinflacao/comunicadoscopom"
+  - titulo: "IBGE, Sidra, tabela 5932: PIB e setores, taxa trimestral com ajuste sazonal"
+    url: "https://sidra.ibge.gov.br/tabela/5932"
+  - titulo: "IBGE, Sidra, tabela 1846: valor adicionado por setor a preços correntes"
+    url: "https://sidra.ibge.gov.br/tabela/1846"
+  - titulo: "IBGE, Sidra, tabela 5434: PNAD Contínua, ocupados por grupamento de atividade"
+    url: "https://sidra.ibge.gov.br/tabela/5434"
 draft: false
 gate: true
 ---
@@ -50,10 +58,10 @@ Fonte: IBGE, Pesquisa Mensal de Serviços (Sidra, tabela 8688).
 
 ## O contexto
 
-Os serviços são a maior parte da economia brasileira, e o resultado de outubro é o primeiro dado mensal do quarto trimestre depois de o IBGE informar, em 2 de dezembro, a queda de 0,4% do PIB no terceiro. Na quarta-feira (9), o Copom manteve a Selic em 13,75% e escreveu no comunicado que os indicadores de atividade são consistentes com uma trajetória de desaceleração no acumulado de 2026. A queda nos serviços às famílias, mais sensíveis à renda e ao crédito, e nos serviços prestados a empresas vai na mesma direção.
+Os serviços são a maior parte da economia brasileira, e o resultado de outubro completa as pesquisas mensais do IBGE para o mês, depois da indústria e do varejo, e chega oito dias depois de o IBGE informar, em 2 de dezembro, a queda de 0,4% do PIB no terceiro. Na quarta-feira (9), o Copom manteve a Selic em 13,75% e escreveu no comunicado que os indicadores de atividade são consistentes com uma trajetória de desaceleração no acumulado de 2026. A queda nos serviços às famílias, mais sensíveis à renda e ao crédito, e nos serviços prestados a empresas vai na mesma direção.
 
 ## A leitura do Grafous
 
-Os serviços resistiram mais que a indústria ao longo de 2026, mas o número de outubro mostra que a desaceleração chegou também ao setor que mais emprega. Isso é o efeito esperado de juros em 13,75%, que o Banco Central mantém porque as expectativas de inflação seguem subindo. O dilema é conhecido: a economia esfria e a inflação esperada não cede, porque o mercado duvida da trajetória das contas públicas. A saída mais barata para a atividade não está em pressionar o Banco Central, mas em dar ao ajuste fiscal a credibilidade que permitiria juros menores sem pôr a moeda em xeque.
+Os serviços já haviam recuado 0,4% no PIB do terceiro trimestre, enquanto a indústria cresceu 1,0%, e o número de outubro mostra que a desaceleração continua no setor que mais emprega. Isso é o efeito esperado de juros em 13,75%, que o Banco Central mantém porque as expectativas de inflação seguem subindo. O dilema é conhecido: a economia esfria e a inflação esperada não cede, e o próprio Copom diz acompanhar como a política fiscal afeta a política monetária e os ativos financeiros. A saída mais barata para a atividade não está em pressionar o Banco Central, mas em dar ao ajuste fiscal a credibilidade que permitiria juros menores sem pôr a moeda em xeque.
 
 Este texto tem caráter informativo e não constitui recomendação de investimento.
