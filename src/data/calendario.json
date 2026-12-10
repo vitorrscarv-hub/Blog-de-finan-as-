@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-08",
+  "atualizado": "2026-12-09",
   "acoes": [
     {
       "empresa": "Gerdau",
@@ -219,17 +219,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII GGR ZAG",
-      "ticker": "GGRC11",
-      "valorPorCota": 0.1,
-      "dataBase": "2026-12-01",
-      "dataPagamento": "2026-12-08",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo GGRC, consulta ao cadastro do fundo em 03/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdHUkMiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII CI IPCA",
       "ticker": "ICRI11",
@@ -822,6 +811,39 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo BCRI, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJDUkkiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII CLAVE IN",
+      "ticker": "CLIN11",
+      "valorPorCota": 1,
+      "dataBase": "2026-12-08",
+      "dataPagamento": "2026-12-15",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo CLIN, consulta ao cadastro do fundo em 09/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNMSU4iLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII PCIP PAX",
+      "ticker": "PCIP11",
+      "valorPorCota": 1,
+      "dataBase": "2026-12-08",
+      "dataPagamento": "2026-12-15",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo PCIP, consulta ao cadastro do fundo em 09/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlBDSVAiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII PSEC PAX",
+      "ticker": "PSEC11",
+      "valorPorCota": 0.6,
+      "dataBase": "2026-12-08",
+      "dataPagamento": "2026-12-15",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo PSEC, consulta ao cadastro do fundo em 09/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlBTRUMiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
