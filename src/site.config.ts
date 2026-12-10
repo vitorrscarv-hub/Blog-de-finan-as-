@@ -54,6 +54,8 @@ export const SITE = {
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
         '2026-12-09-copom-mantem-selic-13-75-projecao-sobe-3-6-fed-eleva-juros',
+        '2026-12-07-stf-maioria-validar-lei-dosimetria-dino-sexto-voto',
+        '2026-12-07-focus-ipca-2027-5-32-oitava-alta-pib-2027-0-71',
         '2026-12-05-fachin-arquiva-relatorios-seis-ministros-stf-caso-master',
         '2026-12-05-b3-fazenda-acordo-mercado-regulado-carbono-sbce',
         '2026-12-04-balanca-comercial-superavit-7-7-bi-novembro-exportacao-recorde',
