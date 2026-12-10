@@ -18,13 +18,13 @@ gate: true
 
 Delegados da Polícia Federal que conduzem a Operação Compliance Zero, que apura o caso do Banco Master, entregaram nesta quarta-feira (9) ao presidente do Supremo Tribunal Federal (STF), Edson Fachin, relatórios que apontam indícios de crimes envolvendo os ministros Alexandre de Moraes, Dias Toffoli e Kassio Nunes Marques, segundo a Gazeta do Povo, o g1 e O Antagonista. Os documentos seguem sob sigilo. Sobre o ministro André Mendonça, relator do caso no tribunal, os delegados mantiveram a conclusão de que não há elementos de relevância penal.
 
-Os investigadores não dizem quais crimes teriam sido cometidos nem pedem a abertura de inquéritos, de acordo com a Gazeta do Povo e O Antagonista. Segundo O Antagonista, eles enquadram os fatos na regra da Lei Orgânica da Magistratura que manda a autoridade policial remeter os autos ao tribunal competente quando surgem indícios de crime de um magistrado. Indício não é prova, e nenhum dos três ministros foi denunciado.
+Os investigadores não dizem quais crimes teriam sido cometidos, de acordo com a Gazeta do Povo e O Antagonista, nem pedem a abertura de inquéritos, segundo a Gazeta. Segundo O Antagonista, eles enquadram os fatos na regra da Lei Orgânica da Magistratura que manda a autoridade policial remeter os autos ao tribunal competente quando surgem indícios de crime de um magistrado. Indício não é prova, e nenhum dos três ministros foi denunciado.
 
 ## Uma disputa dentro da PF
 
 Os relatórios foram enviados direto a Fachin, sem passar pelo diretor-geral da PF, Andrei Rodrigues, segundo a Gazeta do Povo. De acordo com o jornal, o conteúdo é praticamente o mesmo das versões que Rodrigues havia rejeitado no mês passado, quando afastou dois delegados de cargos de confiança e mandou refazer o material. A versão refeita sob orientação da direção tratava dos dez ministros da Corte, tinha caráter mais descritivo e incluía Mendonça entre os casos com indícios. Os delegados reverteram esse ponto em relatório complementar assinado por quatro deles.
 
-O caminho até aqui passou pela Procuradoria-Geral da República (PGR). O procurador-geral, Paulo Gonet, considerou que o primeiro material não permitia avaliar o caso, e Fachin pediu a complementação, segundo o g1. Em 3 de dezembro, o presidente do STF deu dez dias para os relatórios serem refeitos e esclareceu que cabia aos delegados que presidem os inquéritos, e não à direção-geral, enviá-los, de acordo com O Antagonista. Os relatórios sobre outros seis ministros já foram arquivados por Fachin, segundo a Gazeta do Povo.
+O caminho até aqui passou pela Procuradoria-Geral da República (PGR). A PGR, chefiada por Paulo Gonet, considerou que o primeiro material não permitia avaliar o caso, e Fachin pediu a complementação, segundo o g1. Em 3 de dezembro, o presidente do STF deu dez dias para os relatórios serem complementados e esclareceu que cabia aos delegados que presidem os inquéritos, e não à direção-geral, enviá-los, de acordo com O Antagonista. Os relatórios sobre outros seis ministros já foram arquivados por Fachin, segundo a Gazeta do Povo.
 
 ## O que dizem os documentos
 
