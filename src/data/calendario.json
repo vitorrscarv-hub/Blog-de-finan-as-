@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-09",
+  "atualizado": "2026-12-11",
   "acoes": [
     {
       "empresa": "Gerdau",
@@ -219,50 +219,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII CI IPCA",
-      "ticker": "ICRI11",
-      "valorPorCota": 1.05,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-10",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo ICRI, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IklDUkkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII ITRI",
-      "ticker": "ITRI11",
-      "valorPorCota": 0.75,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-10",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo ITRI, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IklUUkkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII KINEA HF",
-      "ticker": "KNHF11",
-      "valorPorCota": 1,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-10",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo KNHF, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IktOSEYiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII KINEA UN",
-      "ticker": "KNUQ11",
-      "valorPorCota": 1.06,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-10",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo KNUQ, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IktOVVEiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII HABIT II",
       "ticker": "HABT11",
@@ -877,6 +833,28 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo VRTA, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZSVEEiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII IRIM",
+      "ticker": "IRIM11",
+      "valorPorCota": 0.75,
+      "dataBase": "2026-12-09",
+      "dataPagamento": "2026-12-16",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo IRIM, consulta ao cadastro do fundo em 11/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IklSSU0iLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII RBRY PAX",
+      "ticker": "RBRY11",
+      "valorPorCota": 1,
+      "dataBase": "2026-12-09",
+      "dataPagamento": "2026-12-16",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo RBRY, consulta ao cadastro do fundo em 11/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCUlkiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
