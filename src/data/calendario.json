@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-11",
+  "atualizado": "2026-12-12",
   "acoes": [
     {
       "empresa": "Gerdau",
@@ -83,6 +83,18 @@
       "fonte": {
         "titulo": "Petrobras, Fato Relevante de 06/08/2026: remuneração aos acionistas (segunda parcela, parte em JCP)",
         "url": "https://www.rad.cvm.gov.br/ENET/frmDownloadDocumento.aspx?Tela=ext&descTipo=IPE&CodigoInstituicao=1&numProtocolo=1553780&numSequencia=1078486&numVersao=1"
+      }
+    },
+    {
+      "empresa": "ISA Energia",
+      "ticker": "ISAE4",
+      "tipo": "JCP",
+      "valorPorAcao": 0.302575,
+      "dataCom": "2026-12-10",
+      "dataPagamento": "2026-12-22",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de ISA ENERGIA (ISAE), consulta ao cadastro da companhia em 12/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IklTQUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
@@ -219,72 +231,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII HABIT II",
-      "ticker": "HABT11",
-      "valorPorCota": 0.95,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-11",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo HABT, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkhBQlQiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII KINEA CR",
-      "ticker": "KCRE11",
-      "valorPorCota": 0.08,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-11",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo KCRE, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IktDUkUiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII KINEA RI",
-      "ticker": "KNCR11",
-      "valorPorCota": 1,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-11",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo KNCR, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IktOQ1IiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII KINEA HY",
-      "ticker": "KNHY11",
-      "valorPorCota": 1.05,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-11",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo KNHY, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IktOSFkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII KINEA IP",
-      "ticker": "KNIP11",
-      "valorPorCota": 1,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-11",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo KNIP, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IktOSVAiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII KINEA SC",
-      "ticker": "KNSC11",
-      "valorPorCota": 0.08,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-11",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo KNSC, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IktOU0MiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII BRESCO",
       "ticker": "BRCO11",
@@ -855,6 +801,39 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo RBRY, consulta ao cadastro do fundo em 11/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCUlkiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII MAUA",
+      "ticker": "MCCI11",
+      "valorPorCota": 1,
+      "dataBase": "2026-12-10",
+      "dataPagamento": "2026-12-17",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo MCCI, consulta ao cadastro do fundo em 12/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6Ik1DQ0kiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII VALORAIP",
+      "ticker": "VGIP11",
+      "valorPorCota": 0.997,
+      "dataBase": "2026-12-10",
+      "dataPagamento": "2026-12-17",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo VGIP, consulta ao cadastro do fundo em 12/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZHSVAiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII VALREIII",
+      "ticker": "VGIR11",
+      "valorPorCota": 0.1,
+      "dataBase": "2026-12-10",
+      "dataPagamento": "2026-12-17",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo VGIR, consulta ao cadastro do fundo em 12/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZHSVIiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
