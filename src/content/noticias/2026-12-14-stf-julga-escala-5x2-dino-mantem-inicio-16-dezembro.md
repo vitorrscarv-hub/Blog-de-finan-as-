@@ -12,6 +12,10 @@ fontes:
     url: "https://www.gazetadopovo.com.br/republica/as-vesperas-de-julgamento-no-stf-dino-vota-contra-adiamento-da-escala-5x2/"
   - titulo: "Gazeta do Povo: AGU pede que STF rejeite ação da CNI contra nova escala de trabalho 5x2"
     url: "https://www.gazetadopovo.com.br/economia/agu-pede-que-stf-rejeite-acao-da-cni-contra-nova-escala-de-trabalho-5x2/"
+  - titulo: "Planalto: Emenda Constitucional nº 141, de 16 de outubro de 2026"
+    url: "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc141.htm"
+  - titulo: "Planalto: Decreto nº 13.173, de 19 de novembro de 2026"
+    url: "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/decreto/D13173.htm"
 draft: false
 gate: true
 ---
@@ -24,7 +28,7 @@ A Emenda Constitucional 141, que acabou com a escala 6x1, reduz a jornada semana
 
 Dino votou o mérito das ações, e não apenas a liminar que havia concedido em 12 de novembro, segundo o Estadão. O voto mantém o cronograma aprovado pelo Congresso e permite que as empresas distribuam as 42 horas de forma não uniforme ao longo dos cinco dias, por negociação coletiva, sem adicional de hora extra sobre os minutos que passarem de oito horas diárias.
 
-Sem acordo, até 15 de dezembro de 2027 não haverá adicional de hora extra sobre os 24 minutos que excedam as oito horas diárias nas jornadas de até 8 horas e 24 minutos. A regra geral é de dois dias de descanso na mesma semana, um deles preferencialmente no domingo, mas a fruição pode ser adiada por acordo ou convenção coletiva, desde que preservados os dois dias, de acordo com o jornal.
+Sem acordo, até 15 de dezembro de 2027 não haverá adicional de hora extra sobre os 24 minutos que excedam as oito horas diárias nas jornadas de até 8 horas e 24 minutos. A regra geral é de dois dias de descanso na mesma semana, um deles preferencialmente no domingo, mas, excepcionalmente, a fruição pode ser adiada por acordo ou convenção coletiva, desde que preservados os dois dias, de acordo com o jornal.
 
 Para o relator, a emenda "é oportuna e vem corrigir distorções históricas nas relações de trabalho". Dino também afirmou que disputas individuais ou setoriais que dependam de provas devem ser resolvidas pelas instâncias ordinárias da Justiça, e não pelo STF.
 
@@ -34,11 +38,11 @@ A Confederação Nacional da Indústria (CNI) contesta, em uma ação, o decreto
 
 A Advocacia-Geral da União (AGU) pediu no sábado (12) a rejeição da ação da CNI e afirmou que as normas apenas aplicam a emenda. No mesmo dia, em transmissão ao vivo, o presidente Luiz Inácio Lula da Silva disse ser contra o adiamento. "Se tiver algum problema, se resolve numa mesa de conversação", afirmou, segundo a Gazeta do Povo.
 
-O julgamento da liminar havia sido interrompido em novembro por um pedido de destaque do ministro Luiz Fux, que depois o retirou, de acordo com o Estadão. Na época, o placar estava em 4 a 0 pela manutenção da decisão de Dino.
+O julgamento da liminar havia sido interrompido em novembro por um pedido de destaque do ministro Luiz Fux, que depois o retirou, de acordo com o Estadão. Na época, o placar estava em 4 a 0 pela manutenção da decisão de Dino, segundo a Gazeta do Povo.
 
 ## O efeito no comércio
 
-A transição começa no período de maior movimento do varejo. A CNC estima a contratação de 103,3 mil temporários para o fim de ano, 1,5 mil a menos que em 2025, e projeta que só 3,2% sejam efetivados depois das festas, o menor percentual em sete anos, segundo a Gazeta do Povo. A entidade aponta a mudança na jornada e o aumento de custos entre os motivos.
+A transição começa em um dos períodos de maior movimento do comércio. A CNC estima a contratação de 103,3 mil temporários para o fim de ano, 1,5 mil a menos que em 2025, e projeta que só 3,2% sejam efetivados depois das festas, o menor percentual em sete anos, segundo a Gazeta do Povo. A entidade aponta a mudança na jornada e o aumento de custos entre os motivos.
 
 ## A leitura do Grafous
 
