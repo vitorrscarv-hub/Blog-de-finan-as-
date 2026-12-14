@@ -18,7 +18,7 @@ draft: false
 gate: true
 ---
 
-O ministro da Fazenda, Dario Durigan, descartou nesta segunda-feira (14) a compra do Banco de Brasília (BRB) pela Caixa Econômica Federal, a saída preferida pelo governo do Distrito Federal para a crise do banco. "A Caixa Econômica Federal já tem concluídos os estudos e o caminho não é a aquisição pela Caixa", afirmou a jornalistas, segundo o Estadão, a Gazeta do Povo e o g1. À tarde, depois de se reunir com Durigan e com o futuro ministro da Fazenda, Luiz Carlos Trabuco, a governadora Celina Leão (PP) disse que uma "solução definitiva" será encaminhada "em poucos dias", sem dizer qual.
+O ministro da Fazenda, Dario Durigan, descartou nesta segunda-feira (14) a compra do Banco de Brasília (BRB) pela Caixa Econômica Federal, a saída preferida pelo governo do Distrito Federal para a crise do banco. "A Caixa Econômica Federal já tem concluídos os estudos e o caminho não é a aquisição pela Caixa", afirmou a jornalistas, segundo o Estadão. À tarde, depois de se reunir com Durigan e com o futuro ministro da Fazenda, Luiz Carlos Trabuco, a governadora Celina Leão (PP) disse que uma "solução definitiva" será encaminhada "em poucos dias", sem dizer qual.
 
 ## O que disse o ministro
 
