@@ -53,6 +53,7 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-14-durigan-descarta-compra-brb-caixa-celina-promete-solucao',
         '2026-12-14-stf-julga-escala-5x2-dino-mantem-inicio-16-dezembro',
         '2026-12-14-focus-ipca-2026-5-20-2027-estavel-deficit-2027-0-31',
         '2026-12-10-pf-envia-stf-relatorios-indicios-crimes-moraes-toffoli-nunes-marques',
