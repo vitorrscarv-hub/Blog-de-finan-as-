@@ -1,18 +1,6 @@
 {
-  "atualizado": "2026-12-15",
+  "atualizado": "2026-12-16",
   "acoes": [
-    {
-      "empresa": "Gerdau",
-      "ticker": "GGBR4",
-      "tipo": "Dividendo",
-      "valorPorAcao": 0.34,
-      "dataCom": "2026-11-10",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de GERDAU (GGBR), consulta ao cadastro da companhia em 11/11/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkdHQlIiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
     {
       "empresa": "Metalúrgica Gerdau",
       "ticker": "GOAU4",
@@ -242,6 +230,18 @@
       }
     },
     {
+      "empresa": "Engie Brasil",
+      "ticker": "EGIE3",
+      "tipo": "Dividendo",
+      "valorPorAcao": 0.54420747574,
+      "dataCom": "2026-08-20",
+      "dataPagamento": "2027-02-05",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de ENGIE BRASIL (EGIE), consulta ao cadastro da companhia em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVHSUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
       "empresa": "WEG",
       "ticker": "WEGE3",
       "tipo": "JCP",
@@ -255,94 +255,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII BBIG",
-      "ticker": "BBIG11",
-      "valorPorCota": 0.04,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo BBIG, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJCSUciLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII BEES CRI",
-      "ticker": "BCRI11",
-      "valorPorCota": 0.63,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo BCRI, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJDUkkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII CLAVE IN",
-      "ticker": "CLIN11",
-      "valorPorCota": 1,
-      "dataBase": "2026-12-08",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo CLIN, consulta ao cadastro do fundo em 09/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNMSU4iLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII PCIP PAX",
-      "ticker": "PCIP11",
-      "valorPorCota": 1,
-      "dataBase": "2026-12-08",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo PCIP, consulta ao cadastro do fundo em 09/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlBDSVAiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII PSEC PAX",
-      "ticker": "PSEC11",
-      "valorPorCota": 0.6,
-      "dataBase": "2026-12-08",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo PSEC, consulta ao cadastro do fundo em 09/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlBTRUMiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII RIOB VA",
-      "ticker": "RBVA11",
-      "valorPorCota": 0.09,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo RBVA, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCVkEiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII RIOB RC",
-      "ticker": "RCRB11",
-      "valorPorCota": 1.3,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo RCRB, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJDUkIiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII FATOR VE",
-      "ticker": "VRTA11",
-      "valorPorCota": 0.85,
-      "dataBase": "2026-11-30",
-      "dataPagamento": "2026-12-15",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo VRTA, consulta ao cadastro do fundo em 02/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZSVEEiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII IRIM",
       "ticker": "IRIM11",
@@ -432,6 +344,28 @@
       }
     },
     {
+      "fundo": "FII AFHI CRI",
+      "ticker": "AFHI11",
+      "valorPorCota": 0.97,
+      "dataBase": "2026-12-14",
+      "dataPagamento": "2026-12-21",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo AFHI, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkFGSEkiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII CAPI SEC",
+      "ticker": "CPTS11",
+      "valorPorCota": 0.09,
+      "dataBase": "2026-12-14",
+      "dataPagamento": "2026-12-21",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo CPTS, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNQVFMiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
       "fundo": "FII MANATI",
       "ticker": "MANA11",
       "valorPorCota": 0.11,
@@ -440,6 +374,50 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo MANA, consulta ao cadastro do fundo em 02/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6Ik1BTkEiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII RIZA AKN",
+      "ticker": "RZAK11",
+      "valorPorCota": 1.05,
+      "dataBase": "2026-12-14",
+      "dataPagamento": "2026-12-21",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo RZAK, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJaQUsiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII ARCTIUM",
+      "ticker": "RZAT11",
+      "valorPorCota": 0.95,
+      "dataBase": "2026-12-14",
+      "dataPagamento": "2026-12-21",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo RZAT, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJaQVQiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII RBRX PAX",
+      "ticker": "RBRX11",
+      "valorPorCota": 0.08,
+      "dataBase": "2026-12-14",
+      "dataPagamento": "2026-12-22",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo RBRX, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCUlgiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII CPSH",
+      "ticker": "CPSH11",
+      "valorPorCota": 0.11,
+      "dataBase": "2026-12-14",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo CPSH, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNQU0giLCJ0eXBlRnVuZCI6N30="
       }
     }
   ]
