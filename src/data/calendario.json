@@ -399,6 +399,17 @@
       }
     },
     {
+      "fundo": "FII MAUA RE",
+      "ticker": "MCRE11",
+      "valorPorCota": 0.1,
+      "dataBase": "2026-12-15",
+      "dataPagamento": "2026-12-22",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo MCRE, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6Ik1DUkUiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
       "fundo": "FII RBRX PAX",
       "ticker": "RBRX11",
       "valorPorCota": 0.08,
@@ -410,6 +421,17 @@
       }
     },
     {
+      "fundo": "FII BTLG",
+      "ticker": "BTLG11",
+      "valorPorCota": 0.81,
+      "dataBase": "2026-12-15",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo BTLG, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJUTEciLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
       "fundo": "FII CPSH",
       "ticker": "CPSH11",
       "valorPorCota": 0.11,
@@ -418,6 +440,28 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo CPSH, consulta ao cadastro do fundo em 16/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNQU0giLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII SUNO CRI",
+      "ticker": "SNCI11",
+      "valorPorCota": 1,
+      "dataBase": "2026-12-15",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo SNCI, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlNOQ0kiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII SUNO EL",
+      "ticker": "SNEL11",
+      "valorPorCota": 0.1,
+      "dataBase": "2026-12-15",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo SNEL, consulta ao cadastro do fundo em 16/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlNORUwiLCJ0eXBlRnVuZCI6N30="
       }
     }
   ]
