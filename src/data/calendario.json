@@ -1,30 +1,6 @@
 {
-  "atualizado": "2026-12-16",
+  "atualizado": "2026-12-17",
   "acoes": [
-    {
-      "empresa": "Metalúrgica Gerdau",
-      "ticker": "GOAU4",
-      "tipo": "Dividendo",
-      "valorPorAcao": 0.16,
-      "dataCom": "2026-11-10",
-      "dataPagamento": "2026-12-16",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de GERDAU MET (GOAU), consulta ao cadastro da companhia em 11/11/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkdPQVUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
-    {
-      "empresa": "Suzano",
-      "ticker": "SUZB3",
-      "tipo": "Dividendo",
-      "valorPorAcao": 0.00455231,
-      "dataCom": "2026-04-29",
-      "dataPagamento": "2026-12-16",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de SUZANO S.A. (SUZB), consulta ao cadastro da companhia em 08/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlNVWkIiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
     {
       "empresa": "Petrobras",
       "ticker": "PETR3",
@@ -256,28 +232,6 @@
   ],
   "fiis": [
     {
-      "fundo": "FII IRIM",
-      "ticker": "IRIM11",
-      "valorPorCota": 0.75,
-      "dataBase": "2026-12-09",
-      "dataPagamento": "2026-12-16",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo IRIM, consulta ao cadastro do fundo em 11/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IklSSU0iLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII RBRY PAX",
-      "ticker": "RBRY11",
-      "valorPorCota": 1,
-      "dataBase": "2026-12-09",
-      "dataPagamento": "2026-12-16",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo RBRY, consulta ao cadastro do fundo em 11/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCUlkiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
       "fundo": "FII MAUA",
       "ticker": "MCCI11",
       "valorPorCota": 1,
@@ -355,6 +309,17 @@
       }
     },
     {
+      "fundo": "FII CPSH",
+      "ticker": "CPSH11",
+      "valorPorCota": 0.11,
+      "dataBase": "2026-12-14",
+      "dataPagamento": "2026-12-21",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo CPSH, consulta ao cadastro do fundo em 17/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNQU0giLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
       "fundo": "FII CAPI SEC",
       "ticker": "CPTS11",
       "valorPorCota": 0.09,
@@ -421,6 +386,28 @@
       }
     },
     {
+      "fundo": "FII ALIANZA",
+      "ticker": "ALZR11",
+      "valorPorCota": 0.085,
+      "dataBase": "2026-12-16",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo ALZR, consulta ao cadastro do fundo em 17/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkFMWlIiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII BTG SHOP",
+      "ticker": "BPML11",
+      "valorPorCota": 0.92,
+      "dataBase": "2026-12-16",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo BPML, consulta ao cadastro do fundo em 17/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkJQTUwiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
       "fundo": "FII BTLG",
       "ticker": "BTLG11",
       "valorPorCota": 0.81,
@@ -462,6 +449,17 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo SNEL, consulta ao cadastro do fundo em 16/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlNORUwiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII XP MALLS",
+      "ticker": "XPML11",
+      "valorPorCota": 0.8,
+      "dataBase": "2026-12-16",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo XPML, consulta ao cadastro do fundo em 17/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlhQTUwiLCJ0eXBlRnVuZCI6N30="
       }
     }
   ]
