@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-17",
+  "atualizado": "2026-12-18",
   "acoes": [
     {
       "empresa": "Petrobras",
@@ -158,6 +158,18 @@
       }
     },
     {
+      "empresa": "Engie Brasil",
+      "ticker": "EGIE3",
+      "tipo": "JCP",
+      "valorPorAcao": 0.07236750731,
+      "dataCom": "2026-12-17",
+      "dataPagamento": "2027-01-12",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de ENGIE BRASIL (EGIE), consulta ao cadastro da companhia em 18/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVHSUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
       "empresa": "Suzano",
       "ticker": "SUZB3",
       "tipo": "JCP",
@@ -231,39 +243,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII MAUA",
-      "ticker": "MCCI11",
-      "valorPorCota": 1,
-      "dataBase": "2026-12-10",
-      "dataPagamento": "2026-12-17",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo MCCI, consulta ao cadastro do fundo em 12/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6Ik1DQ0kiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII VALORAIP",
-      "ticker": "VGIP11",
-      "valorPorCota": 0.997,
-      "dataBase": "2026-12-10",
-      "dataPagamento": "2026-12-17",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo VGIP, consulta ao cadastro do fundo em 12/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZHSVAiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII VALREIII",
-      "ticker": "VGIR11",
-      "valorPorCota": 0.1,
-      "dataBase": "2026-12-10",
-      "dataPagamento": "2026-12-17",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo VGIR, consulta ao cadastro do fundo em 12/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlZHSVIiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII TOPP PAX",
       "ticker": "TOPP11",
@@ -427,6 +406,17 @@
       "fonte": {
         "titulo": "B3: rendimentos do fundo CPSH, consulta ao cadastro do fundo em 16/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkNQU0giLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII MAUA RE",
+      "ticker": "MCRE11",
+      "valorPorCota": 0.0764,
+      "dataBase": "2026-12-17",
+      "dataPagamento": "2026-12-23",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo MCRE, consulta ao cadastro do fundo em 18/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6Ik1DUkUiLCJ0eXBlRnVuZCI6N30="
       }
     },
     {
