@@ -12,6 +12,8 @@ fontes:
     url: "https://www.estadao.com.br/economia/brb-conclui-acordo-com-adesao-dos-cinco-tribunais-de-justica-do-pais/"
   - titulo: "g1: BRB, da expansão ao colapso: entenda como o banco do DF cresceu, entrou em crise e agora tenta se salvar"
     url: "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/brb-da-expansao-ao-colapso-entenda-como-o-banco-do-df-cresceu-entrou-em-crise-e-agora-tenta-se-salvar.ghtml"
+  - titulo: "Estadão: Durigan diz que Caixa concluiu estudos sobre BRB e que 'caminho não é a aquisição'"
+    url: "https://www.estadao.com.br/economia/durigan-caixa-estudos-brb-caminho-nao-e-aquisicao/"
 draft: false
 gate: true
 ---
@@ -28,13 +30,13 @@ A empresa terá um comitê gestor paritário, com representantes do Conselho Nac
 
 ## Quem paga a conta
 
-Os pagamentos sairão de um Fundo de Reserva Extraordinário, administrado pela Caixa. Entram nele os recursos da venda e administração dos ativos transferidos e pelo menos 25% da remuneração calculada pela Selic sobre os depósitos judiciais que passarem à Caixa. Entram também parte dos novos depósitos judiciais do tribunal do DF, as cotas de livre disponibilidade dos fundos de participação de estados e municípios que cabem ao DF e aportes do próprio governo distrital.
+Os pagamentos sairão de um Fundo de Reserva Extraordinário, em conta vinculada na Caixa. Entram nele os recursos da venda e administração dos ativos transferidos e pelo menos 25% da remuneração calculada pela Selic sobre os depósitos judiciais que passarem à Caixa. Entram também parte dos novos depósitos judiciais do tribunal do DF, as cotas de livre disponibilidade dos fundos de participação de estados e municípios que cabem ao DF e aportes do próprio governo distrital.
 
 Se o fundo não bastar, o DF terá de contratar com a Caixa um empréstimo, garantido pelas cotas dos fundos de participação. A linha de liquidez de R$ 3 bilhões ao BRB tem prazo de dez anos, custo máximo de 100% do CDI e garantia em créditos ou ativos financeiros do DF.
 
 Os tribunais que aderirem precisam firmar novos contratos com a Caixa para administrar seus depósitos, com duração mínima de 15 anos e remuneração de no máximo 75% da Selic. A MP também diz que o regime não atenua as responsabilidades previstas nas leis de improbidade administrativa e de crimes contra o sistema financeiro, e autoriza a Advocacia-Geral da União a agir na Justiça em defesa do patrimônio federal.
 
-Em 14 de dezembro, o ministro da Fazenda, Dario Durigan, havia descartado a compra do BRB pela Caixa. O desenho final mantém o banco sob controle do DF.
+Em 14 de dezembro, o ministro da Fazenda, Dario Durigan, havia descartado a compra do BRB pela Caixa, segundo o Estadão. O acordo dispensa a privatização do banco, de acordo com o g1.
 
 ## A leitura do Grafous
 
