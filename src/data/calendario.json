@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-18",
+  "atualizado": "2026-12-21",
   "acoes": [
     {
       "empresa": "Petrobras",
@@ -158,6 +158,18 @@
       }
     },
     {
+      "empresa": "Allos",
+      "ticker": "ALOS3",
+      "tipo": "Dividendo",
+      "valorPorAcao": 0.291922806,
+      "dataCom": "2026-12-18",
+      "dataPagamento": "2027-01-05",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de ALLOS (ALOS), consulta ao cadastro da companhia em 21/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkFMT1MiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
       "empresa": "Engie Brasil",
       "ticker": "EGIE3",
       "tipo": "JCP",
@@ -243,39 +255,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII TOPP PAX",
-      "ticker": "TOPP11",
-      "valorPorCota": 0.45,
-      "dataBase": "2026-12-11",
-      "dataPagamento": "2026-12-18",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo TOPP, consulta ao cadastro do fundo em 15/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlRPUFAiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII URCA REN",
-      "ticker": "URPR11",
-      "valorPorCota": 0.232,
-      "dataBase": "2026-12-11",
-      "dataPagamento": "2026-12-18",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo URPR, consulta ao cadastro do fundo em 15/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlVSUFIiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII URCA REN",
-      "ticker": "URPR11",
-      "valorPorCota": 0.3,
-      "dataBase": "2026-12-11",
-      "dataPagamento": "2026-12-18",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo URPR, consulta ao cadastro do fundo em 15/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlVSUFIiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII AFHI CRI",
       "ticker": "AFHI11",
