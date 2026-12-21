@@ -53,6 +53,7 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-21-toffoli-homologa-adiamento-reforma-tributaria-1-marco-improrrogavel',
         '2026-12-21-acordo-adiar-reforma-tributaria-marco-stf-toffoli',
         '2026-12-21-mp-brb-acordo-stf-caixa-empresa-publica-depositos-judiciais',
         '2026-12-10-pf-envia-stf-relatorios-indicios-crimes-moraes-toffoli-nunes-marques',
