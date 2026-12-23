@@ -1,30 +1,6 @@
 {
-  "atualizado": "2026-12-22",
+  "atualizado": "2026-12-23",
   "acoes": [
-    {
-      "empresa": "CPFL Energia",
-      "ticker": "CPFE3",
-      "tipo": "Dividendo",
-      "valorPorAcao": 3.731536204,
-      "dataCom": "2026-04-29",
-      "dataPagamento": "2026-12-22",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de CPFL ENERGIA (CPFE), consulta ao cadastro da companhia em 15/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkNQRkUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
-    {
-      "empresa": "ISA Energia",
-      "ticker": "ISAE4",
-      "tipo": "JCP",
-      "valorPorAcao": 0.302575,
-      "dataCom": "2026-12-10",
-      "dataPagamento": "2026-12-22",
-      "fonte": {
-        "titulo": "B3: proventos em dinheiro de ISA ENERGIA (ISAE), consulta ao cadastro da companhia em 12/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IklTQUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
-      }
-    },
     {
       "empresa": "Copel",
       "ticker": "CPLE3",
@@ -122,6 +98,18 @@
       }
     },
     {
+      "empresa": "Marcopolo",
+      "ticker": "POMO4",
+      "tipo": "Dividendo",
+      "valorPorAcao": 0.08,
+      "dataCom": "2026-12-22",
+      "dataPagamento": "2027-01-06",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de MARCOPOLO (POMO), consulta ao cadastro da companhia em 23/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlBPTU8iLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
       "empresa": "Engie Brasil",
       "ticker": "EGIE3",
       "tipo": "JCP",
@@ -131,6 +119,18 @@
       "fonte": {
         "titulo": "B3: proventos em dinheiro de ENGIE BRASIL (EGIE), consulta ao cadastro da companhia em 18/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVHSUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Lojas Renner",
+      "ticker": "LREN3",
+      "tipo": "JCP",
+      "valorPorAcao": 0.248519,
+      "dataCom": "2026-12-22",
+      "dataPagamento": "2027-01-12",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de LOJAS RENNER (LREN), consulta ao cadastro da companhia em 23/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkxSRU4iLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
@@ -231,28 +231,6 @@
     }
   ],
   "fiis": [
-    {
-      "fundo": "FII MAUA RE",
-      "ticker": "MCRE11",
-      "valorPorCota": 0.1,
-      "dataBase": "2026-12-15",
-      "dataPagamento": "2026-12-22",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo MCRE, consulta ao cadastro do fundo em 16/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6Ik1DUkUiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII RBRX PAX",
-      "ticker": "RBRX11",
-      "valorPorCota": 0.08,
-      "dataBase": "2026-12-14",
-      "dataPagamento": "2026-12-22",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo RBRX, consulta ao cadastro do fundo em 16/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IlJCUlgiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
     {
       "fundo": "FII ALIANZA",
       "ticker": "ALZR11",
