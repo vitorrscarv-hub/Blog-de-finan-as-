@@ -8,6 +8,8 @@ teaser: "O Tesouro projeta a dívida bruta subindo até 92,1% do PIB em 2031, ce
 fontes:
   - titulo: "Tesouro Nacional: Tesouro Nacional divulga 9ª edição do Relatório de Projeções Fiscais (28/12/2026)"
     url: "https://www.gov.br/tesouronacional/pt-br/noticias/tesouro-nacional-divulga-9a-edicao-do-relatorio-de-projecoes-fiscais"
+  - titulo: "Tesouro Transparente: Relatório de Projeções Fiscais, 9ª edição (dezembro de 2026)"
+    url: "https://www.tesourotransparente.gov.br/publicacoes/relatorio-de-projecoes-fiscais/2026/21"
 draft: false
 gate: true
 ---
@@ -18,7 +20,7 @@ Segundo o Tesouro, a revisão decorre principalmente da atualização do cenári
 
 ## O resultado primário e o esforço que falta
 
-O relatório projeta melhora gradual do resultado primário do Governo Central, de um déficit de 0,6% do PIB em 2026 para um superávit de 1,5% do PIB em 2036. Essa trajetória, porém, depende do cumprimento do centro das metas fiscais do projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027 e de um esforço fiscal ainda não definido. Para o período de 2027 a 2036, o Tesouro estima um esforço adicional médio de 1,0% do PIB ao ano, menor que o 1,2% da edição anterior.
+O relatório projeta melhora gradual do resultado primário do Governo Central, de um déficit de 0,6% do PIB em 2026 para um superávit de 1,5% do PIB em 2036. Essa trajetória, porém, depende do cumprimento do centro das metas fiscais do projeto de Lei de Diretrizes Orçamentárias (PLDO) de 2027 e de um esforço fiscal adicional para cumpri-las. Para o período de 2027 a 2036, o Tesouro estima um esforço adicional médio de 1,0% do PIB ao ano, menor que o 1,2% da edição anterior.
 
 Por hipótese, esse esforço aparece no relatório como medidas adicionais de receita, mas o Tesouro ressalva que ele pode ser alcançado por diferentes combinações de receitas e despesas. O documento traz um quadro sobre o pacote de ajuste fiscal recém-aprovado e distingue as medidas já incorporadas às projeções das que foram aprovadas depois do fechamento do cenário. Estas, segundo o órgão, poderão reduzir o esforço necessário e preservar espaço para as despesas discricionárias.
 
@@ -41,6 +43,6 @@ O relatório aponta o descompasso dentro do arcabouço fiscal. As despesas obrig
 
 ## A leitura do Grafous
 
-O próprio Tesouro diz o que o mercado repete há meses: com os juros onde estão, a dívida continua subindo por mais cinco anos, e o pacote de ajuste, embora ajude, não basta. Há ainda um esforço de 1% do PIB por ano sem medida definida, e o relatório o trata, por hipótese, como aumento de receita. O ponto mais revelador é o das despesas obrigatórias, que crescem acima do limite e comprimem tudo o que é investimento e funcionamento do Estado. Sem reforma das regras que fazem esses gastos crescerem sozinhos, o arcabouço vira apenas um contador do aperto. Para o investidor, a mensagem é que o prêmio de risco dos juros longos tem fundamento técnico, assinado pelo próprio governo.
+O próprio Tesouro reconhece: com os juros onde estão, a dívida continua subindo por mais cinco anos, e o pacote de ajuste, embora ajude, não basta. Há ainda um esforço de 1% do PIB por ano sem medida definida, e o relatório o trata, por hipótese, como aumento de receita. O ponto mais revelador é o das despesas obrigatórias, que crescem acima do limite e comprimem tudo o que é investimento e funcionamento do Estado. Sem reforma das regras que fazem esses gastos crescerem sozinhos, o arcabouço vira apenas um contador do aperto. Para o investidor, a mensagem é que o prêmio de risco dos juros longos tem fundamento técnico, assinado pelo próprio governo.
 
 Este texto tem caráter informativo e não constitui recomendação de investimento.
