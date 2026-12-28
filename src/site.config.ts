@@ -53,11 +53,12 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-28-eua-atacam-alvos-militares-cuba-brasil-condena',
+        '2026-12-28-focus-ipca-2026-5-21-pib-1-67-ultimo-boletim-do-ano',
         '2026-12-21-acordo-adiar-reforma-tributaria-marco-stf-toffoli',
         '2026-12-21-mp-brb-acordo-stf-caixa-empresa-publica-depositos-judiciais',
         '2026-12-10-pf-envia-stf-relatorios-indicios-crimes-moraes-toffoli-nunes-marques',
         '2026-12-10-servicos-recuam-0-3-outubro-segunda-queda-seguida',
-        '2026-12-09-copom-mantem-selic-13-75-projecao-sobe-3-6-fed-eleva-juros',
       ],
     },
   },
