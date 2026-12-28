@@ -53,6 +53,7 @@ export const SITE = {
       // posição do carrossel (1 = primeira), sem precisar estar em `materias`. Sem notícia recente, a janela some.
       janela: { ativo: true, editoria: 'Tecnologia', posicao: 3, dias: 7 },
       materias: [
+        '2026-12-28-tesouro-projecoes-fiscais-divida-bruta-pico-92-1-pib-2031',
         '2026-12-28-eua-atacam-alvos-militares-cuba-brasil-condena',
         '2026-12-28-focus-ipca-2026-5-21-pib-1-67-ultimo-boletim-do-ano',
         '2026-12-21-acordo-adiar-reforma-tributaria-marco-stf-toffoli',
