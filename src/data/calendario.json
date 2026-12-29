@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-28",
+  "atualizado": "2026-12-29",
   "acoes": [
     {
       "empresa": "Bradesco",
@@ -71,6 +71,18 @@
       "fonte": {
         "titulo": "B3: proventos em dinheiro de MARCOPOLO (POMO), consulta ao cadastro da companhia em 23/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlBPTU8iLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Direcional",
+      "ticker": "DIRR3",
+      "tipo": "Dividendo",
+      "valorPorAcao": 0.5,
+      "dataCom": "2026-12-28",
+      "dataPagamento": "2027-01-12",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de DIRECIONAL (DIRR), consulta ao cadastro da companhia em 29/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkRJUlIiLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
@@ -179,6 +191,18 @@
       "fonte": {
         "titulo": "B3: proventos em dinheiro de ENGIE BRASIL (EGIE), consulta ao cadastro da companhia em 16/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IkVHSUUiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
+      "empresa": "Localiza",
+      "ticker": "RENT3",
+      "tipo": "JCP",
+      "valorPorAcao": 0.581011603,
+      "dataCom": "2026-12-28",
+      "dataPagamento": "2027-02-17",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de LOCALIZA (RENT), consulta ao cadastro da companhia em 29/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6IlJFTlQiLCJsYW5ndWFnZSI6InB0LWJyIn0="
       }
     },
     {
