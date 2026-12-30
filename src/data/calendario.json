@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-29",
+  "atualizado": "2026-12-30",
   "acoes": [
     {
       "empresa": "Bradesco",
@@ -251,6 +251,17 @@
       "dataPagamento": "2026-12-30",
       "fonte": {
         "titulo": "B3: rendimentos do fundo GZIT, consulta ao cadastro do fundo em 22/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdaSVQiLCJ0eXBlRnVuZCI6N30="
+      }
+    },
+    {
+      "fundo": "FII GAZIT",
+      "ticker": "GZIT11",
+      "valorPorCota": 0.36,
+      "dataBase": "2026-12-21",
+      "dataPagamento": "2026-12-30",
+      "fonte": {
+        "titulo": "B3: rendimentos do fundo GZIT, consulta ao cadastro do fundo em 30/12/2026",
         "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdaSVQiLCJ0eXBlRnVuZCI6N30="
       }
     }
