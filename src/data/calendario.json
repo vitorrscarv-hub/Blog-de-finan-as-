@@ -1,5 +1,5 @@
 {
-  "atualizado": "2026-12-30",
+  "atualizado": "2026-12-31",
   "acoes": [
     {
       "empresa": "Bradesco",
@@ -170,6 +170,18 @@
       }
     },
     {
+      "empresa": "Motiva",
+      "ticker": "MOTV3",
+      "tipo": "JCP",
+      "valorPorAcao": 0.13890939074,
+      "dataCom": "2026-12-21",
+      "dataPagamento": "2027-01-26",
+      "fonte": {
+        "titulo": "B3: proventos em dinheiro de MOTIVA SA (MOTV), consulta ao cadastro da companhia em 31/12/2026",
+        "url": "https://sistemaswebb3-listados.b3.com.br/listedCompaniesProxy/CompanyCall/GetListedSupplementCompany/eyJpc3N1aW5nQ29tcGFueSI6Ik1PVFYiLCJsYW5ndWFnZSI6InB0LWJyIn0="
+      }
+    },
+    {
       "empresa": "Taesa",
       "ticker": "TAEE11",
       "tipo": "Dividendo",
@@ -242,28 +254,5 @@
       }
     }
   ],
-  "fiis": [
-    {
-      "fundo": "FII GAZIT",
-      "ticker": "GZIT11",
-      "valorPorCota": 0.42,
-      "dataBase": "2026-12-21",
-      "dataPagamento": "2026-12-30",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo GZIT, consulta ao cadastro do fundo em 22/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdaSVQiLCJ0eXBlRnVuZCI6N30="
-      }
-    },
-    {
-      "fundo": "FII GAZIT",
-      "ticker": "GZIT11",
-      "valorPorCota": 0.36,
-      "dataBase": "2026-12-21",
-      "dataPagamento": "2026-12-30",
-      "fonte": {
-        "titulo": "B3: rendimentos do fundo GZIT, consulta ao cadastro do fundo em 30/12/2026",
-        "url": "https://sistemaswebb3-listados.b3.com.br/fundsProxy/fundsCall/GetListedSupplementFunds/eyJpZGVudGlmaWVyRnVuZCI6IkdaSVQiLCJ0eXBlRnVuZCI6N30="
-      }
-    }
-  ]
+  "fiis": []
 }
